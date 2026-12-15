@@ -1,9 +1,6 @@
 [README.md](https://github.com/user-attachments/files/36360372/README.md)
-<p align="center">
-  <img src="assets/saturnrecomp-logo.png" alt="SaturnRecomp" width="640">
-</p>
 
-# Sonic Jam — SaturnRecomp
+# Sonic Jam — PC Port
 
 **Sonic Jam** (Sega Saturn, 1997) running natively on Windows through **SaturnRecomp**, an experimental clean-room Saturn runtime. It adds a **16:9 widescreen Sonic World**, a **Vulkan renderer** with higher internal resolution, **frame interpolation up to 240 Hz** and **cheats** for the Mega Drive games in the collection.
 
