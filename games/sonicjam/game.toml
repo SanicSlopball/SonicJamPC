@@ -1,0 +1,15 @@
+[game]
+name       = "Sonic Jam"
+prefix     = "sonicjam"
+product_no = "MK-81079"
+disc       = "../../discs/Sonic Jam (USA).cue"
+bios       = "../../bios/saturn_jp.bin"
+
+[[module]]
+name        = "main"
+file        = "/0LOADER"
+cpu         = "sh2"
+compression = "none"
+load_addr   = 0x0600A800
+entry       = 0x0600A800
+first_read  = true
